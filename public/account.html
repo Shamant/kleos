@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kleos Account</title>
+    <link rel="stylesheet" href="/home.css" />
+  </head>
+  <body class="account-page">
+    <canvas id="homeWaveCanvas" aria-hidden="true"></canvas>
+    <div class="bg">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <main class="container account-container">
+      <nav class="top-dock" aria-label="Primary navigation">
+        <div class="sidebar-brand">
+          <span class="sidebar-logo">Kleos</span>
+          <span class="sidebar-sub">Your Music Identity Engine</span>
+        </div>
+        <a class="dock-link" href="/library.html">Home</a>
+        <a class="dock-link" href="/search.html">Search</a>
+        <a class="dock-link active" href="/account.html">Account</a>
+        <a class="dock-link" href="/sonic-profile.html">Sonic Profile</a>
+      </nav>
+
+      <div id="accountDetails" class="account-details"></div>
+    </main>
+
+    <div id="accountModal" class="account-modal hidden" role="dialog" aria-modal="true" aria-labelledby="accountModalTitle">
+      <div class="account-modal-card">
+        <h2 id="accountModalTitle">Remove playlist?</h2>
+        <p id="accountModalMessage" class="account-modal-message"></p>
+        <p class="meta account-modal-note">This removes it from Kleos only. Your Spotify playlist stays untouched.</p>
+        <div class="account-modal-actions">
+          <button type="button" id="accountModalCancel" class="hero-ghost">Cancel</button>
+          <button type="button" id="accountModalConfirm">Remove</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/account.js"></script>
+  </body>
+</html>

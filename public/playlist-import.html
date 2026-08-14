@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kleos Playlist</title>
+    <link rel="stylesheet" href="/home.css" />
+  </head>
+  <body class="playlist-import-page">
+    <canvas id="homeWaveCanvas" aria-hidden="true"></canvas>
+    <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+    <div class="bg">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <main class="container">
+      <nav class="top-dock" aria-label="Primary navigation">
+        <div class="sidebar-brand">
+          <span class="sidebar-logo">Kleos</span>
+          <span class="sidebar-sub">Your Music Identity Engine</span>
+        </div>
+        <a class="dock-link" href="/library.html">Home</a>
+        <a class="dock-link" href="/search.html">Search</a>
+        <a class="dock-link active" href="/account.html">Account</a>
+        <a class="dock-link" href="/sonic-profile.html">Sonic Profile</a>
+      </nav>
+
+      <div id="playlistImportRoot" class="playlist-import-root">
+        <div class="loading-state" aria-label="Loading playlist" role="status">
+          <div class="loading-spinner" aria-hidden="true"></div>
+        </div>
+      </div>
+    </main>
+
+    <script src="/playlist-import.js"></script>
+  </body>
+</html>

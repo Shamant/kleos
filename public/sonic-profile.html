@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kleos Sonic Profile</title>
+    <link rel="stylesheet" href="/home.css" />
+  </head>
+  <body>
+    <canvas id="homeWaveCanvas" aria-hidden="true"></canvas>
+    <div class="bg">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <main class="container">
+      <nav class="top-dock" aria-label="Primary navigation">
+        <div class="sidebar-brand">
+          <span class="sidebar-logo">Kleos</span>
+          <span class="sidebar-sub">Your Music Identity Engine</span>
+        </div>
+        <a class="dock-link" href="/library.html">Home</a>
+        <a class="dock-link" href="/search.html">Search</a>
+        <a class="dock-link" href="/account.html">Account</a>
+        <a class="dock-link active" href="/sonic-profile.html">Sonic Profile</a>
+      </nav>
+
+      <header class="hero">
+        <h1>Your Sonic<br />Wrapped.</h1>
+        <p class="sub">A story-mode profile of what your library sounds like, why those patterns repeat, and how your emotional taste map forms.</p>
+      </header>
+
+      <section class="panel sonic-profile-panel">
+        <div id="sonicIntro" class="sonic-intro hidden">
+          <canvas id="soundIntroCanvas" width="900" height="320" aria-hidden="true"></canvas>
+          <div class="intro-caption">
+            <p class="stage-label">Generating</p>
+            <h3>Mapping your sound waves...</h3>
+            <p>Signal harmonics, rhythmic energy, and lyrical vectors are being fused into your profile.</p>
+          </div>
+        </div>
+
+        <div id="sonicProfileContent"></div>
+      </section>
+    </main>
+
+    <script src="/sonic-profile.js"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0e"/>
+      <stop offset="56%" stop-color="#1a2235"/>
+      <stop offset="100%" stop-color="#19456e"/>
+    </linearGradient>
+    <linearGradient id="skin2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4c6a9"/>
+      <stop offset="100%" stop-color="#d99a7c"/>
+    </linearGradient>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c0d2ff"/>
+      <stop offset="100%" stop-color="#7a97d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg2)"/>
+  <circle cx="180" cy="120" r="240" fill="#4ac9ff" opacity="0.18"/>
+  <circle cx="1320" cy="840" r="330" fill="#8794ff" opacity="0.16"/>
+  <ellipse cx="790" cy="820" rx="360" ry="120" fill="#000" opacity="0.24"/>
+  <rect x="520" y="440" width="620" height="280" rx="130" fill="url(#hoodie)"/>
+  <rect x="710" y="300" width="230" height="220" rx="100" fill="url(#skin2)"/>
+  <path d="M668 300 C710 250 940 250 986 300 L986 388 L668 388 Z" fill="#101829"/>
+  <rect x="746" y="362" width="24" height="62" rx="12" fill="#f4f7ff"/>
+  <rect x="868" y="362" width="24" height="62" rx="12" fill="#f4f7ff"/>
+  <path d="M600 480 C555 600 585 700 682 736" stroke="#d9e5ff" stroke-width="30" stroke-linecap="round" fill="none" opacity="0.8"/>
+  <path d="M1060 480 C1105 600 1075 700 978 736" stroke="#d9e5ff" stroke-width="30" stroke-linecap="round" fill="none" opacity="0.8"/>
+  <rect x="702" y="592" width="258" height="26" rx="13" fill="#f6fbff" opacity="0.72"/>
+</svg>
